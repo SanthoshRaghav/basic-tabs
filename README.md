@@ -1,1 +1,2 @@
-# React + Vite
+# Basic Tabs
+![Alt text](image.png)

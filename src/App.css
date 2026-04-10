@@ -1,0 +1,31 @@
+.container {
+  width: 80%;
+  max-width: 700px;
+  margin: 30px auto;
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+}
+
+.btn {
+  flex: 1;
+  cursor: pointer;
+  padding: 10px;
+  background-color: #383838;
+  border: 1px solid #555;
+  border-bottom: 0;
+  color: #aaa;
+}
+
+.active {
+  background-color: #242424;
+  color: #fff;
+}
+
+.content {
+  border: 1px solid #555;
+  padding: 14px;
+  min-height: 200px;
+}
